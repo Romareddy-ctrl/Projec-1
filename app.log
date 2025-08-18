@@ -1,0 +1,135 @@
+[2025-08-13 11:54:27,664 - INFO] - Welcome to the Online Banking
+[2025-08-13 11:59:54,393 - INFO] - Welcome to the Online Banking
+[2025-08-13 12:00:05,071 - INFO] - user account number is 123456 and pin is 5656
+[2025-08-13 12:21:41,764 - INFO] - Welcome to the Online Banking
+[2025-08-13 12:21:54,794 - INFO] - user account number is 12345 and pin is 6565
+[2025-08-13 12:23:58,665 - INFO] - Welcome to the Online Banking
+[2025-08-13 12:24:03,931 - INFO] - user account number is 12345 and pin is 6565
+[2025-08-13 12:24:03,931 - INFO] - user succesfully logined
+[2025-08-13 12:29:56,874 - INFO] - Welcome to the Online Banking
+[2025-08-13 12:30:03,339 - INFO] - user account number is 12345 and pin is 6666
+[2025-08-13 12:30:03,339 - WARNING] - Incorrect login credentials
+[2025-08-13 12:30:03,340 - WARNING] - login credentials incorrect 12345 and 6666
+[2025-08-13 12:30:09,926 - INFO] - Welcome to the Online Banking
+[2025-08-13 12:30:15,039 - INFO] - user account number is 12345 and pin is 6565
+[2025-08-13 12:30:15,040 - INFO] - user succesfully logined
+[2025-08-13 12:30:33,234 - INFO] - Welcome to the Online Banking
+[2025-08-13 12:30:39,788 - INFO] - user account number is 12345 and pin is 6565
+[2025-08-13 12:30:39,788 - INFO] - user succesfully logined
+[2025-08-13 12:30:39,789 - INFO] - ('1. Balence enquiry', '2. Withdrawal\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit')
+[2025-08-13 12:47:55,053 - INFO] - Welcome to the Online Banking
+[2025-08-13 12:48:00,310 - INFO] - user account number is 12345 and pin is 6565
+[2025-08-13 12:48:00,311 - INFO] - user succesfully logined
+[2025-08-13 12:48:00,312 - INFO] - ('1. Balence enquiry', '2. Withdrawal\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit')
+[2025-08-13 12:48:20,992 - INFO] - Welcome to the Online Banking
+[2025-08-13 12:48:25,724 - INFO] - user account number is 12345 and pin is 6565
+[2025-08-13 12:48:25,724 - INFO] - user succesfully logined
+[2025-08-13 12:48:25,725 - INFO] - ('1. Balence enquiry', '2. Withdrawal\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit')
+[2025-08-13 12:49:48,284 - INFO] - Welcome to the Online Banking
+[2025-08-13 12:49:53,885 - INFO] - user account number is 12345 and pin is 6565
+[2025-08-13 12:49:53,885 - INFO] - user succesfully logined
+[2025-08-13 12:49:53,886 - INFO] - ('1. Balence enquiry', '2. Withdrawal\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit')
+[2025-08-13 12:50:59,451 - INFO] - Welcome to the Online Banking
+[2025-08-13 12:51:04,282 - INFO] - user account number is 12345 and pin is 6565
+[2025-08-13 12:51:04,283 - INFO] - user succesfully logined
+[2025-08-13 12:51:04,284 - INFO] - ('1. Balence enquiry', '2. Withdrawal\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit')
+[2025-08-13 12:56:44,333 - INFO] - Welcome to the Online Banking
+[2025-08-13 12:56:48,195 - INFO] - user account number is 12345 and pin is 6565
+[2025-08-13 12:56:48,195 - INFO] - user succesfully logined
+[2025-08-13 12:56:48,196 - INFO] - ('1. Balence enquiry', '2. Withdrawal\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit')
+[2025-08-13 12:56:49,938 - DEBUG] - User in balence page 
+[2025-08-14 11:22:12,515 - INFO] - Welcome to the Online Banking
+[2025-08-14 11:22:25,298 - INFO] - user account number is 12345 and pin is 6363
+[2025-08-14 11:22:25,298 - WARNING] - Incorrect login credentials
+[2025-08-14 11:22:25,298 - WARNING] - login credentials incorrect 12345 and 6363
+[2025-08-14 11:23:23,084 - INFO] - Welcome to the Online Banking
+[2025-08-14 11:23:27,964 - INFO] - user account number is 12345 and pin is 6565
+[2025-08-14 11:23:27,964 - INFO] - user succesfully logined
+[2025-08-14 11:23:27,965 - INFO] - ('1. Balence enquiry', '2. Withdrawal\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit')
+[2025-08-14 11:23:30,044 - DEBUG] - User in withdrawal page 
+[2025-08-14 11:23:40,035 - INFO] - 1000 withdrawal successfully and current amount is 0
+[2025-08-14 11:54:36,896 - INFO] - Welcome to the Online Banking
+[2025-08-14 11:54:42,815 - INFO] - user account number is 12345 and pin is 6565
+[2025-08-14 11:54:42,816 - INFO] - user succesfully logined
+[2025-08-14 11:54:42,817 - INFO] - ('1. Balence enquiry', '2. Withdrawal\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit')
+[2025-08-14 11:54:44,955 - DEBUG] - User in transfer page 
+[2025-08-14 11:55:00,922 - INFO] - Received account is 2000 and amount is 2000
+[2025-08-14 11:55:00,922 - WARNING] - 2000 user not found
+[2025-08-14 11:55:09,318 - INFO] - Welcome to the Online Banking
+[2025-08-14 11:55:14,556 - INFO] - user account number is 12345 and pin is 6565
+[2025-08-14 11:55:14,557 - INFO] - user succesfully logined
+[2025-08-14 11:55:14,559 - INFO] - ('1. Balence enquiry', '2. Withdrawal\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit')
+[2025-08-14 11:55:17,959 - DEBUG] - User in transfer page 
+[2025-08-14 11:55:26,956 - INFO] - Received account is 23456 and amount is 2000
+[2025-08-14 11:55:57,162 - INFO] - Welcome to the Online Banking
+[2025-08-14 11:56:01,008 - INFO] - user account number is 12345 and pin is 6565
+[2025-08-14 11:56:01,009 - INFO] - user succesfully logined
+[2025-08-14 11:56:01,010 - INFO] - ('1. Balence enquiry', '2. Withdrawal\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit')
+[2025-08-14 11:56:02,958 - DEBUG] - User in transfer page 
+[2025-08-14 11:56:08,918 - INFO] - Received account is 23456 and amount is 2000
+[2025-08-14 11:57:37,140 - INFO] - Welcome to the Online Banking
+[2025-08-14 11:57:41,022 - INFO] - user account number is 12345 and pin is 6565
+[2025-08-14 11:57:41,022 - INFO] - user succesfully logined
+[2025-08-14 11:57:41,023 - INFO] - ('1. Balence enquiry', '2. Withdrawal\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit')
+[2025-08-14 11:57:42,935 - DEBUG] - User in transfer page 
+[2025-08-14 11:57:50,476 - INFO] - Received account is 23456 and amount is 2000
+[2025-08-14 12:00:34,628 - INFO] - Welcome to the Online Banking
+[2025-08-14 12:00:39,305 - INFO] - user account number is 12345 and pin is 6565
+[2025-08-14 12:00:39,305 - INFO] - user succesfully logined
+[2025-08-14 12:00:39,306 - INFO] - ('1. Balence enquiry', '2. Withdrawal\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit')
+[2025-08-14 12:00:40,937 - DEBUG] - User in transfer page 
+[2025-08-14 12:00:46,436 - INFO] - Received account is 23456 and amount is 2000
+[2025-08-14 12:01:04,686 - INFO] - Welcome to the Online Banking
+[2025-08-14 12:01:09,130 - INFO] - user account number is 12345 and pin is 6565
+[2025-08-14 12:01:09,131 - INFO] - user succesfully logined
+[2025-08-14 12:01:09,132 - INFO] - ('1. Balence enquiry', '2. Withdrawal\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit')
+[2025-08-14 12:01:10,728 - DEBUG] - User in transfer page 
+[2025-08-14 12:01:17,287 - INFO] - Received account is 23456 and amount is 2000
+[2025-08-14 12:01:17,288 - INFO] - 2000 transfer successfully and current balence is {12345: ['Roma', 'Date of birth', 8000], 23456: ['Reddy', '6-5-2003', 4000]}
+[2025-08-14 12:19:46,026 - INFO] - Welcome to the Online Banking
+[2025-08-14 12:19:49,930 - INFO] - user account number is 12345 and pin is 6565
+[2025-08-14 12:19:49,931 - INFO] - user succesfully logined
+[2025-08-14 12:19:49,932 - INFO] - ('1. Balence enquiry', '2. Withdrawal\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit')
+[2025-08-14 12:19:52,116 - DEBUG] - User in balence page 
+[2025-08-14 12:19:52,117 - INFO] - 12345 user current amount 10000
+[2025-08-14 12:34:01,519 - INFO] - Welcome to the Online Banking
+[2025-08-14 12:34:06,514 - INFO] - user account number is 12345 and pin is 6565
+[2025-08-14 12:34:06,515 - INFO] - user succesfully logined
+[2025-08-14 12:34:39,758 - INFO] - Welcome to the Online Banking
+[2025-08-14 12:34:43,107 - INFO] - user account number is 12345 and pin is 6565
+[2025-08-14 12:34:43,107 - INFO] - user succesfully logined
+[2025-08-14 12:35:40,780 - INFO] - Welcome to the Online Banking
+[2025-08-14 12:35:45,016 - INFO] - user account number is 12345 and pin is 6565
+[2025-08-14 12:35:45,017 - INFO] - user succesfully logined
+[2025-08-14 12:35:45,018 - INFO] - ('1. Balence enquiry', '2. Withdrawal\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit')
+[2025-08-14 12:35:47,796 - DEBUG] - User in transfer page 
+[2025-08-14 12:35:53,096 - INFO] - Received account is 23456 and amount is 2000
+[2025-08-14 12:35:53,096 - INFO] - 2000 transfer successfully and current balence is {12345: ['Roma', 'Date of birth', 8000], 23456: ['Reddy', '6-5-2003', 4000]}
+[2025-08-14 12:35:53,096 - WARNING] - login credentials incorrect 12345 and 6565
+[2025-08-14 12:35:53,097 - INFO] - user succesfully logined
+[2025-08-14 12:35:53,098 - INFO] - ('1. Balence enquiry', '2. Withdrawal\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit')
+[2025-08-14 12:35:59,182 - DEBUG] - User in balence page 
+[2025-08-14 12:35:59,182 - INFO] - 12345 user current amount 8000
+[2025-08-14 12:35:59,183 - WARNING] - login credentials incorrect 12345 and 6565
+[2025-08-14 12:35:59,183 - INFO] - user succesfully logined
+[2025-08-14 12:35:59,184 - INFO] - ('1. Balence enquiry', '2. Withdrawal\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit')
+[2025-08-14 12:36:04,234 - DEBUG] - User in balence page 
+[2025-08-14 12:36:04,235 - INFO] - 12345 user current amount 8000
+[2025-08-14 12:36:04,235 - WARNING] - login credentials incorrect 12345 and 6565
+[2025-08-14 12:36:04,235 - INFO] - user succesfully logined
+[2025-08-14 12:36:04,236 - INFO] - ('1. Balence enquiry', '2. Withdrawal\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit')
+[2025-08-14 12:36:07,805 - DEBUG] - User in withdrawal page 
+[2025-08-14 12:36:10,540 - INFO] - 200 withdrawal successfully and current amount is 7800
+[2025-08-14 12:36:10,540 - WARNING] - login credentials incorrect 12345 and 6565
+[2025-08-14 12:36:10,540 - INFO] - user succesfully logined
+[2025-08-14 12:36:10,541 - INFO] - ('1. Balence enquiry', '2. Withdrawal\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit')
+[2025-08-14 12:36:12,872 - DEBUG] - User in deposite page 
+[2025-08-14 12:36:17,175 - INFO] - 2000 withdrawal successfully and current amount is 9800
+[2025-08-14 12:36:17,176 - WARNING] - login credentials incorrect 12345 and 6565
+[2025-08-14 12:36:17,176 - INFO] - user succesfully logined
+[2025-08-14 12:36:17,177 - INFO] - ('1. Balence enquiry', '2. Withdrawal\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit')
+[2025-08-14 12:36:20,364 - DEBUG] - User in history page 
+[2025-08-14 12:36:20,365 - WARNING] - login credentials incorrect 12345 and 6565
+[2025-08-14 12:36:20,365 - INFO] - user succesfully logined
+[2025-08-14 12:36:20,366 - INFO] - ('1. Balence enquiry', '2. Withdrawal\n', '3. Deposite\n', '4. Transfer\n', '5. History\n', '6. Exit')
+[2025-08-14 12:36:23,875 - DEBUG] - User in exit page 
